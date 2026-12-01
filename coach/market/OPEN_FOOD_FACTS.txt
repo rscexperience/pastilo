@@ -1,0 +1,9 @@
+Derived catalogue from Open Food Facts contributors, Italian market extract.
+Source: https://world.openfoodfacts.org/data
+The derived database is available under the Open Database License 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+Individual source contents are available under the Database Contents License 1.0.
+https://opendatacommons.org/licenses/dbcl/1-0/
+The Coach distributes the catalogue as a compressed browser index.
+The Android source transformation is described by tool/build_market_catalogue.py.
+The website export is described by scripts/export-market-catalogue.py.
