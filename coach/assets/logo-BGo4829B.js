@@ -1,0 +1,1 @@
+var e=`/pastilo/coach/assets/logo-Bd4SZ6jD.svg`;export{e as t};
